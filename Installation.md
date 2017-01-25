@@ -28,7 +28,19 @@ It will ask for a secret.
 The local file generated is valid (it will be a PNG in the current directory named like the image file in input).
 
 It is not sure for now how it works but it seems to upload the image (``./uyr -t image.png``).
-It should not work as twitter convert the image during the process, so the original steganographied bits should be lost. Furthermore, twitter seems to convert png to jpe.
+
+It should not work as twitter convert the image during the process, so the original steganographied bits should be lost.
+~~Furthermore, twitter seems to convert png to jpe.~~
+It is possible to recover a png file from twitter even if only a jpg version is presented.
+The url of the jpg image can be modified (change the .jpg at the end of the url with .png).
+But still it is not the same image.
+
+md5|file 
+---|---
+ace6239738e11da0764133e67200c9b0 | steno.png
+76b85d76f60bc059ae6099211fc57049 | downloaded.png
+
+
 
 
 ```
