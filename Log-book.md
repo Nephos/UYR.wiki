@@ -2,7 +2,7 @@
 
 - __(3 hours, 2 people) 24/01/2017__: Update opencv. The project uses the old api. Modules, functions and functions changes are done. The work required to understand the dependencies (not documented) and to basically understand the api of opencv. The steganography stuff seems to be integrated inside the project (no external dep).
 
--- __(3 hours, 2 people) 25/01/2017__: Install python-twitter. Twitter does compress the uploaded files, so the bits are lost. Uploading 2 little files (4,9KB) does not modify the new file.
+-- __(3 hours, 2 people) 25/01/2017__: Install python-twitter. Twitter does compress the uploaded files, so the bits are lost. Uploading 2 little files (4,9KB) does not modify the new file in some cases.
 
 # Step 2 - Analyse the steganography action
 
