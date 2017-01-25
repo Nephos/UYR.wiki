@@ -18,16 +18,17 @@ Go to [twitter dev](https://apps.twitter.com/app/new) and setup a new app. It it
 ## Start
 
 ```
-./uyr.py --image image --video video -m -t image
+./uyr.py --image image --video video -m
 ```
 
 - image is the key file to use
 - video is the video with the message
 
-It will ask for a secret and the tweet text.
-It is not sure for now how it works but it seems to upload the image (``-t image``).
-It should not work as twitter convert the image during the process, so the original steganographied bits should be lost.
-If ``-t image`` is not specified, it will not upload the image. The local file created is valid and the message can be extracted.
+It will ask for a secret.
+The local file generated is valid (it will be a PNG in the current directory named like the image file in input).
+
+It is not sure for now how it works but it seems to upload the image (``./uyr -t image.png``).
+It should not work as twitter convert the image during the process, so the original steganographied bits should be lost. Furthermore, twitter seems to convert png to jpe.
 
 
 ```
