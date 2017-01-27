@@ -42,6 +42,7 @@ ace6239738e11da0764133e67200c9b0 | steno.png
 76b85d76f60bc059ae6099211fc57049 | downloaded.png
 
 As expected, the downloaded file does not contain the message.
+Twitter reformat the images uploaded, LSB technique seems totally inefficient in this case.
 
 
 
